@@ -1,18 +1,16 @@
 #include <stdio.h>
-#include <string.h>
 
 int main(void) {
-    /* Already done for you: read one line of text into name and drop the
-       Enter key from its end. If there is no input, name stays empty.
-       The Strings lesson covers reading lines in detail. */
-    char name[256] = "";
-    fgets(name, sizeof name, stdin);
-    name[strcspn(name, "\r\n")] = '\0';
+   double num1 = 0.0;
+   double num2 = 0.0;
 
-    /* TODO: print the two lines described in the exercise.
-       Use a %s placeholder for name; do not type any name yourself. */
-       printf("Hello, %s!\n", name);
-       printf("Welcome to C.");
+   scanf("%lf", &num1);
+   scanf("%lf", &num2);
+
+   double sum = num1 + num2;
+   printf("%f\n", sum);
+   sum = num1 + num2;
+   printf("%d", (int)sum);
 
     return 0;
 }
